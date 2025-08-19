@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1732399676 source:c:\users\pc\downloads\proyectopoo\moto.cpp
+	"Moto.h"
+	<iostream>
+
+1732399676 c:\users\pc\downloads\proyectopoo\moto.h
+	<iostream>
+
+1732389592 source:c:\users\pc\downloads\proyectopoo\motoenduro.cpp
+	"MotoEnduro.h"
+
+1732332290 c:\users\pc\downloads\proyectopoo\motoenduro.h
+	"Moto.h"
+	<iostream>
+
+1732389580 source:c:\users\pc\downloads\proyectopoo\motociudad.cpp
+	"MotoCiudad.h"
+
+1732332340 c:\users\pc\downloads\proyectopoo\motociudad.h
+	"Moto.h"
+	<iostream>
+
+1732395742 source:c:\users\pc\downloads\proyectopoo\main.cpp
+	<iostream>
+	<string.h>
+	"Moto.h"
+	"MotoEnduro.h"
+	"MotoCiudad.h"
+
